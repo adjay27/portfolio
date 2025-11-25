@@ -1,0 +1,12 @@
+
+@import "tailwindcss";
+@import "tailwindcss/utilities";
+
+
+
+
+html,
+body {
+  scroll-behavior: smooth;
+  font-family: 'Outfit', sans-serif;
+}
